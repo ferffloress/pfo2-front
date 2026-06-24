@@ -82,14 +82,14 @@ La estética debe evocar el anime japonés contemporáneo aplicado a branding de
   const agents = [
     {
       name: "Primer Agente",
-      model: "Claude Code Sonnet 4.6",
+      model: "Claude Code - Sonnet 4.6",
       url: "https://pfo2-cc.netlify.app/",
       label: "Abrir pfo2-cc",
       accent: "coral",
     },
     {
       name: "Segundo Agente",
-      model: "GPT 5.5",
+      model: "Codex - GPT 5.5",
       url: "https://pfo2-codex.netlify.app/",
       label: "Abrir pfo2-codex",
       accent: "teal",

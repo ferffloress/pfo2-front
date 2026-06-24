@@ -7,7 +7,7 @@
 
 ## Link al deploy unificado
 
-- Placeholder: `https://<tu-link-vercel>.vercel.app`
+- `https://pfo2-fernandaflores.netlify.app/`
 
 ## Prompt exacto utilizado
 
