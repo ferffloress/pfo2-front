@@ -5,19 +5,6 @@
 - Nombre: Fernanda Flores
 - Asignatura: Desarrollo de Sistemas Web (Front End) - 2° Comision E
 
-## Portada del proyecto
-
-La aplicación inicia en una página de portada que contiene el prompt utilizado y dos accesos directos:
-
-1. **Link 1:** Landing Page generada por el Primer Agente.
-   - URL: https://pfo2-cc.netlify.app/
-   - Agente: Claude Code
-   - Modelo: Claude Code Sonnet 4.6
-2. **Link 2:** Landing Page generada por el Segundo Agente.
-   - URL: https://pfo2-codex.netlify.app/
-   - Agente: Codex
-   - Modelo: GPT 5.5
-
 ## Link al deploy unificado
 
 - Placeholder: `https://<tu-link-vercel>.vercel.app`
@@ -102,9 +89,33 @@ La estética debe evocar el anime japonés contemporáneo aplicado a branding de
 - Código limpio, comentado por sección
 ```
 
+## Portada del proyecto
+
+La aplicación inicia en una página de portada que contiene el prompt utilizado y dos accesos directos:
+
+1. **Link 1:** Landing Page generada por el Primer Agente.
+   - URL: https://pfo2-cc.netlify.app/
+   - Agente: Claude Code
+   - Modelo: Claude Code Sonnet 4.6
+2. **Link 2:** Landing Page generada por el Segundo Agente.
+   - URL: https://pfo2-codex.netlify.app/
+   - Agente: Codex
+   - Modelo: GPT 5.5
+
 ## Capturas de pantalla de ambos sitios generados
 
-- Captura 1: Sitio generado por Primer Agente (Claude Code Sonnet 4.6).
-- Captura 2: Sitio generado por Segundo Agente (GPT 5.5).
+### Primer Agente: Claude Code Sonnet 4.6
 
-> Nota: Agrega las capturas de pantalla en el repositorio cuando estén disponibles.
+![Hero del sitio generado por Claude Code Sonnet 4.6](public/img/screenshot1.png)
+
+![Sección Nosotros del sitio generado por Claude Code Sonnet 4.6](public/img/screenshot2.png)
+
+![Sección Servicios del sitio generado por Claude Code Sonnet 4.6](public/img/screenshot3.png)
+
+### Segundo Agente: GPT 5.5
+
+![Hero del sitio generado por GPT 5.5](public/img/screenshot4.png)
+
+![Sección Nosotros del sitio generado por GPT 5.5](public/img/screenshot5.png)
+
+![Sección Servicios del sitio generado por GPT 5.5](public/img/screenshot6.png)
